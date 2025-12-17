@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="财务核算组织及银行维护流程图" id="finance-org-bank-flow">
+    <mxGraphModel dx="2000" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1100">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- 纵向三大泳道 -->
+        <mxCell id="business" value="业务单位/共享中心" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=0;startSize=40;fillColor=#f5f5f5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="1800" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="mdm_op" value="主数据运营组" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=0;startSize=40;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="50" y="360" width="1800" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="system" value="系统" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=0;startSize=40;fillColor=#e6ffe6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="580" width="1800" height="320" as="geometry"/>
+        </mxCell>
+        
+        <!-- 横向子泳道（6列 + 备注） -->
+        <!-- 业务单位/共享中心行 -->
+        <mxCell id="b_oa" value="OA系统" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_twy" value="通财云" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="250" width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_zjk" value="通财云中间库" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="500" width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_mdm" value="MDM系统" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="750" width="300" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_yt" value="业务中台2.5" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="1050" width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_down" value="下游系统" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="1300" width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_note" value="备注" style="swimlane;fontStyle=1;startSize=30;" vertex="1" parent="business">
+          <mxGeometry x="1550" width="250" height="240" relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- 主数据运营组行 -->
+        <mxCell id="o_oa" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_twy" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="250" width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_zjk" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="500" width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_mdm" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="750" width="300" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_yt" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="1050" width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_down" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="1300" width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="o_note" value="" style="swimlane;" vertex="1" parent="mdm_op">
+          <mxGeometry x="1550" width="250" height="180" relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- 系统行 -->
+        <mxCell id="s_oa" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_twy" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="250" width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_zjk" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="500" width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_mdm" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="750" width="300" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_yt" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="1050" width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_down" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="1300" width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_note" value="" style="swimlane;" vertex="1" parent="system">
+          <mxGeometry x="1550" width="250" height="280" relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- 核心节点（可直接拖箭头连接） -->
+        <mxCell value="开始" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="b_oa">
+          <mxGeometry x="65" y="50" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell value="发起OA需求单&#xa;(内部组织)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cbad;strokeColor=#d6b656;" vertex="1" parent="b_oa">
+          <mxGeometry x="65" y="130" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell value="维护信息&#xa;(晋文博)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="b_twy">
+          <mxGeometry x="65" y="100" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell value="每半小时同步" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="b_zjk">
+          <mxGeometry x="65" y="100" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell value="补充EBS映射&#xa;/维护外部/银行信息" style="rounded=1;
